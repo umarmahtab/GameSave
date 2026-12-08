@@ -16,18 +16,11 @@ GameSave is a Windows desktop app that automatically backs up your PC game saves
 - **Save folder suggestions.** GameSave can suggest existing save folders for recognized games, including Red Dead Redemption 2, Stardew Valley, and Cyberpunk 2077. You can select a folder manually for other games.
 - **Flexible storage.** Choose a folder on your PC or an external drive. Each snapshot contains ordinary files you can browse or copy in Explorer.
 
-## Install or run
+## Install on Windows
 
-GameSave is built for 64-bit Windows and requires the Microsoft Edge WebView2 Runtime.
+GameSave requires 64-bit Windows and the Microsoft Edge WebView2 Runtime. Check [GitHub Releases](https://github.com/umarmahtab/GameSave/releases) for downloads, or follow [Build from source](#build-from-source).
 
-| File | How to use it |
-| --- | --- |
-| `GameSave-Setup-1.0.0.exe` | Run setup to install GameSave for your Windows account and add it to the Start menu. |
-| `GameSave-1.0.0.exe` | Run the standalone executable directly. |
-
-Check [GitHub Releases](https://github.com/umarmahtab/GameSave/releases) for Windows downloads. To compile a local copy, follow [Build from source](#build-from-source).
-
-To update an installed copy, choose **Quit GameSave** from the tray and run the new installer. To uninstall, use **Settings → Apps → Installed apps → GameSave** in Windows or run `Uninstall GameSave.exe` from the installation folder. Uninstalling removes GameSave's tracking settings and keeps your backups and original saves.
+To update, quit GameSave from the system tray and run the new installer. To uninstall, open **Settings → Apps → Installed apps → GameSave** in Windows. Uninstalling removes GameSave's tracking settings and keeps your backups and original saves.
 
 ## Quick start
 
