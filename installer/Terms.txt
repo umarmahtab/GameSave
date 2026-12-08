@@ -1,0 +1,7 @@
+GameSave is a Windows utility for keeping local copies of your game saves.
+
+You may install and use GameSave for personal use. GameSave stores saves and backups on your PC or on the drive you choose. It does not upload them.
+
+You choose which save folders to track. Restoring a backup replaces the contents of the selected save folder. Keep a separate copy of important saves.
+
+You can uninstall GameSave from Windows Settings. Uninstalling removes the app, its Start menu shortcut, and its tracking settings. It keeps your backup folders and original game saves.

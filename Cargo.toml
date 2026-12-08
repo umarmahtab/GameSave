@@ -1,0 +1,20 @@
+[package]
+name = "gamesave"
+version = "1.0.0"
+edition = "2021"
+build = "build.rs"
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+serde = {version="1",features=["derive"]}
+serde_json = "1"
+sha2 = "0.10"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = {version="1",features=["v4","serde"]}
+walkdir = "2"
+rfd = {version="0.16",default-features=false}
+windows-sys = {version="0.61",features=["Win32_Foundation","Win32_System_Diagnostics_ToolHelp","Win32_System_Threading","Win32_Security","Win32_Storage_FileSystem","Win32_UI_Shell","Win32_UI_WindowsAndMessaging"]}
+

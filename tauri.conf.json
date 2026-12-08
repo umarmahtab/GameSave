@@ -1,0 +1,30 @@
+{
+  "productName": "GameSave",
+  "version": "1.0.0",
+  "identifier": "dev.umarmahtab.gamesave",
+  "build": {
+    "frontendDist": "dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "GameSave",
+        "decorations": false,
+        "width": 1040,
+        "height": 680,
+        "minWidth": 780,
+        "minHeight": 550
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; img-src 'self' data:"
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": [
+      "icons/icon.ico"
+    ]
+  }
+}
