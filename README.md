@@ -6,6 +6,8 @@ GameSave is a Windows desktop app that automatically backs up your PC game saves
 
 **Version 1.0.0** is the first release. The features listed below are implemented and ready to use, though you may still run into bugs or game-specific quirks. Bug reports and pull requests are welcome.
 
+![GameSave showing an automatic backup for Red Dead Redemption 2](docs/gamesave-screenshot.png)
+
 ## Features
 
 - **Automatic backups.** Keep GameSave running in the system tray. It creates a backup after a tracked game closes and skips duplicate snapshots when the save files are unchanged.
